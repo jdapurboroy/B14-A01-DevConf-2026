@@ -1,0 +1,53 @@
+
+ /* common code */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Inter", sans-serif;
+}
+
+.container{
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.reset-list{
+    list-style: none;
+}
+
+.primary-btn{
+    padding: 12px 30px;
+    background-color: #1D4ED8;
+    border-color:#1D4ED8;
+    color: #ffff;
+    border-radius: 10px;
+    border:1px solid #1D4ED8;
+    text-decoration: none;
+
+    
+}
+/* header sec start */
+.header{
+    padding:23px 0;
+}
+.header-innr{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-menu .main-nav ul{
+    display: flex;
+    align-items: center;
+
+}
+
+.header-menu .main-nav ul li{
+    padding:0 12px;
+}
+.header-menu .main-nav ul li a{
+   text-decoration: none;
+   color: #575757;
+   font-size: 16px;
+}
