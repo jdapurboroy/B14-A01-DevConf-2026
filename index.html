@@ -1,189 +1,322 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-</head>
-<body>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
     <header class="header">
-        <div class="container">
-            <div class="header-innr">
-                <div class="header-logo">
-                    <div class="logo">
-                      <img src="assets/images/logo.png" alt="">
-                    </div>
-                </div>
-                <div class="header-menu">
-                    <nav class="main-nav">
-                        <ul class="reset-list">
-                            <li><a href="#">Schedule</a></li>
-                            <li><a href="#">Tracks</a></li>
-                            <li><a href="#">Venue</a></li>
-                            <li><a href="#">Blog</a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="header-btn">
-                    <a href="#" class="primary-btn">Register Now</a>
-                </div>
-           </div>
+      <div class="container">
+        <div class="header-innr">
+          <div class="header-logo">
+            <div class="logo">
+              <img src="assets/images/logo.png" alt="" />
+            </div>
+          </div>
+          <div class="header-menu">
+            <nav class="main-nav">
+              <ul class="reset-list">
+                <li><a href="#">Schedule</a></li>
+                <li><a href="#">Tracks</a></li>
+                <li><a href="#">Venue</a></li>
+                <li><a href="#">Blog</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="header-btn">
+            <a href="#" class="primary-btn">Register Now</a>
+          </div>
         </div>
+      </div>
     </header>
 
     <section class="banner-sec">
-        <div class="banner-bg inline-bg" style="background-image: url(assets/images/banner.jpg);"></div>
-        <div class="container">
-            <div class="banner-sec-innr">
-               <h2 class="bnner-sec-title">Code. Connect. Create</h2>
-               <p>Join 4,000+ engineers, founders, and builders at the premier developer conference of 2026. Three days of cutting-edge talks, hands-on workshops, and meaningful connections.</p>
-               <div class="bnr-sec-btn">
-                  <a href="#" class="primary-btn">Register Now</a>
-               </div>
-            </div>
+      <div
+        class="banner-bg inline-bg"
+        style="background-image:linear-gradient(
+            rgba(0, 0, 0, -0.35),
+            rgba(0, 0, 0, 0.65)
+        ),url(assets/images/banner.jpg)"
+      ></div>
+      <div class="container">
+        <div class="banner-sec-innr">
+          <h2 class="bnner-sec-title">Code. Connect. Create</h2>
+          <p>
+            Join 4,000+ engineers, founders, and builders at the premier
+            developer conference of 2026. Three days of cutting-edge talks,
+            hands-on workshops, and meaningful connections.
+          </p>
+          <div class="bnr-sec-btn">
+            <a href="#" class="primary-btn">Register Now</a>
+          </div>
         </div>
+      </div>
     </section>
 
-    <section class="speaker-card">
-        <div class="container">
-            <div class="speaker-card-innr">
-                <h2 class="spkr-card-intro-title">Meet the Speakers</h2>
-                <div class="spkr-card-items">
-                    <div class="spkr-card-item">
-                        <div class="spkr-card-item-inr">
-                            <div class="spkr-card-item-img">
-                                <img src="assets/images/andrej.png" alt="">
-                            </div>
-                            <div class="spkr-card-item-des">
-                                <span>AI / ML</span>
-                                <h3>Andrej Karpathy</h3>
-                                <p>Pretraining team, Anthropic</p>
-                            </div>
-                        </div>
-                    </div>
-                          <div class="spkr-card-item">
-                        <div class="spkr-card-item-inr">
-                            <div class="spkr-card-item-img">
-                                <img src="assets/images/demis.png" alt="">
-                            </div>
-                            <div class="spkr-card-item-des">
-                                <span>Demis Hassabis</span>
-                                <h3>Demis Hassabis</h3>
-                                <p>Co-Founder and CEO, Google DeepMind</p>
-                            </div>
-                        </div>
-                    </div>
-                          <div class="spkr-card-item">
-                        <div class="spkr-card-item-inr">
-                            <div class="spkr-card-item-img">
-                                <img src="assets/images/gary.png" alt="">
-                            </div>
-                            <div class="spkr-card-item-des">
-                                <span>Frontend</span>
-                                <h3>Gary Marcus</h3>
-                                <p>Staff Engineer, Vercel</p>
-                            </div>
-                        </div>
-                    </div>
-                     <div class="spkr-card-item">
-                        <div class="spkr-card-item-inr">
-                            <div class="spkr-card-item-img">
-                                <img src="assets/images/mustafa.png" alt="">
-                            </div>
-                            <div class="spkr-card-item-des">
-                                <span>Security</span>
-                                <h3>Mustafa Suleyman</h3>
-                                <p>CEO of Microsoft AI</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    
+    <section class="speaker-card-sec">
+      <div class="container">
+        <div class="speaker-card-innr">
+          <h2 class="spkr-card-intro-title">Meet the Speakers</h2>
+          <div class="spkr-card-items">
+            <div class="spkr-card-item">
+              <div class="spkr-card-item-inr">
+                <div class="spkr-card-item-img">
+                  <img src="assets/images/andrej.png" alt="" />
                 </div>
+                <div class="spkr-card-item-des">
+                  <span>AI / ML</span>
+                  <h3>Andrej Karpathy</h3>
+                  <p>Pretraining team, Anthropic</p>
+                </div>
+              </div>
             </div>
+            <div class="spkr-card-item">
+              <div class="spkr-card-item-inr">
+                <div class="spkr-card-item-img">
+                  <img src="assets/images/demis.png" alt="" />
+                </div>
+                <div class="spkr-card-item-des">
+                  <span>Demis Hassabis</span>
+                  <h3>Demis Hassabis</h3>
+                  <p>Co-Founder and CEO, Google DeepMind</p>
+                </div>
+              </div>
+            </div>
+            <div class="spkr-card-item">
+              <div class="spkr-card-item-inr">
+                <div class="spkr-card-item-img">
+                  <img src="assets/images/gary.png" alt="" />
+                </div>
+                <div class="spkr-card-item-des">
+                  <span>Frontend</span>
+                  <h3>Gary Marcus</h3>
+                  <p>Staff Engineer, Vercel</p>
+                </div>
+              </div>
+            </div>
+            <div class="spkr-card-item">
+              <div class="spkr-card-item-inr">
+                <div class="spkr-card-item-img">
+                  <img src="assets/images/mustafa.png" alt="" />
+                </div>
+                <div class="spkr-card-item-des">
+                  <span>Security</span>
+                  <h3>Mustafa Suleyman</h3>
+                  <p>CEO of Microsoft AI</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
-
 
     <section class="ticket-pricing-sec">
-        <div class="container">
+      <div class="container">
         <div class="ticket-pricing-intro">
-            <h3 class="ticket-pricing-intro-title">Secure Your Spot</h3>
-             <div class="ticket-pricing-intro-des">
-                <p>Early-bird pricing ends August 15, 2026</p>
+          <h3 class="ticket-pricing-intro-title">Secure Your Spot</h3>
+          <div class="ticket-pricing-intro-des">
+            <p>Early-bird pricing ends August 15, 2026</p>
+          </div>
+        </div>
+        <div class="pricing-card-items">
+          <div class="pricing-card-item">
+            <div class="pricing-card-item-inr">
+              <span class="plan-name">Standard</span>
+              <h3 class="plan-price">$399</h3>
+              <p class="plan-duration">per person</p>
 
-             </div>
-       </div>
-             <div class="pricing-card-items">
-                <div class="pricing-card-item">
-                    <div class="pricing-card-item-inr">
-                        <span class="plan-name">Standard</span>
-                        <h3 class="plan-price">$399</h3>
-                        <p class="plan-duration">per person</p>
-
-                        <div class="pricing-card-item-plan-features">
-                            <ul class="reset-list">
-                                <li>Access to all 3 conference days</li>
-                                <li>48 curated technical talks</li>
-                                <li>2 workshop sessions</li>
-                                <li> Networking lunch & coffee breaks</li>
-                                <li> Conference swag bag</li>
-                                <li> Digital recordings (30 days)</li>
-                            </ul>
-                            <div class="plan-features-btn">
-                                <a href="#" class="primary-btn">Get Standard</a>
-                            </div>
-                        </div>
-                    </div>
+              <div class="pricing-card-item-plan-features">
+                <ul class="reset-list">
+                  <li>Access to all 3 conference days</li>
+                  <li>48 curated technical talks</li>
+                  <li>2 workshop sessions</li>
+                  <li>Networking lunch & coffee breaks</li>
+                  <li>Conference swag bag</li>
+                  <li>Digital recordings (30 days)</li>
+                </ul>
+                <div class="plan-features-btn">
+                  <a href="#" class="primary-btn">Get Standard</a>
                 </div>
-                <div class="pricing-card-item active">
-                    <div class="pricing-card-item-inr">
-                        <span class="plan-name">Pro</span>
-                        <h3 class="plan-price">$749</h3>
-                        <p class="plan-duration">per person</p>
+              </div>
+            </div>
+          </div>
+          <div class="pricing-card-item active">
+            <div class="pricing-card-item-inr">
+              <span class="plan-name">Pro</span>
+              <h3 class="plan-price">$749</h3>
+              <p class="plan-duration">per person</p>
 
-                        <div class="pricing-card-item-plan-features">
-                            <ul class="reset-list">
-                                <li>Everything in Standard</li>
-                                <li>Unlimited workshop access</li>
-                                <li>Speaker meet & greet</li>
-                                <li> VIP networking dinner</li>
-                                <li> Lifetime recording access</li>
-                                <li> 1-on-1 mentorship (30 min)</li>
-                            </ul>
-                            <div class="plan-features-btn">
-                                <a href="#" class="primary-btn">Get Standard</a>
-                            </div>
-                        </div>
-                    </div>
+              <div class="pricing-card-item-plan-features">
+                <ul class="reset-list">
+                  <li>Everything in Standard</li>
+                  <li>Unlimited workshop access</li>
+                  <li>Speaker meet & greet</li>
+                  <li>VIP networking dinner</li>
+                  <li>Lifetime recording access</li>
+                  <li>1-on-1 mentorship (30 min)</li>
+                </ul>
+                <div class="plan-features-btn">
+                  <a href="#" class="primary-btn">Get pro</a>
                 </div>
-                <div class="pricing-card-item">
-                    <div class="pricing-card-item-inr">
-                        <span class="plan-name">Team</span>
-                        <h3 class="plan-price">$5,999</h3>
-                        <p class="plan-duration">up to 10 people</p>
+              </div>
+            </div>
+          </div>
+          <div class="pricing-card-item">
+            <div class="pricing-card-item-inr">
+              <span class="plan-name">Team</span>
+              <h3 class="plan-price">$5,999</h3>
+              <p class="plan-duration">up to 10 people</p>
 
-                        <div class="pricing-card-item-plan-features">
-                            <ul class="reset-list">
-                                <li>󠁯 Everything in Pro (10 seats)</li>
-                                <li>Dedicated team lounge access</li>
-                                <li> Private workshop booking</li>
-                                <li> Company logo on event page</li>
-                                <li> Recruitment booth (1 day)</li>
-                                <li> Priority customer support</li>
-                            </ul>
-                            <div class="plan-features-btn">
-                                <a href="#" class="secondary-btn">Contact Us</a>
-                            </div>
-                        </div>
-                    </div>
+              <div class="pricing-card-item-plan-features">
+                <ul class="reset-list">
+                  <li>󠁯 Everything in Pro (10 seats)</li>
+                  <li>Dedicated team lounge access</li>
+                  <li>Private workshop booking</li>
+                  <li>Company logo on event page</li>
+                  <li>Recruitment booth (1 day)</li>
+                  <li>Priority customer support</li>
+                </ul>
+                <div class="plan-features-btn">
+                  <a href="#" class="secondary-btn">Contact Us</a>
                 </div>
-             </div>
-             </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
-</body>
+
+    <section class="why-attend-sec">
+      <div class="container">
+        <div class="why-attend-intro">
+          <p class="section-tag">Why Attend</p>
+          <h2 class="why-attend-title">Why Attend This Conference</h2>
+          <p class="why-attend-subtitle">
+            Every session, workshop, and conversation is built to help you learn
+            faster, connect deeper, and leave inspired.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>Cutting-Edge Insights</h3>
+            <p>
+              Explore the latest trends in AI, design systems, cloud
+              architecture, and product engineering.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3>Meaningful Networking</h3>
+            <p>
+              Meet founders, engineers, and builders from leading teams around
+              the world.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>Hands-On Workshops</h3>
+            <p>
+              Join practical sessions that help you apply new ideas and tools
+              immediately.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <h3>Career Growth</h3>
+            <p>
+              Gain fresh perspectives and actionable strategies you can use at
+              work the next day.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3>Trusted Community</h3>
+            <p>
+              Learn in a welcoming environment shaped by thoughtful speakers and
+              expert mentors.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <h3>Live Q&amp;A Sessions</h3>
+            <p>
+              Ask your questions directly and get insights from leaders who are
+              building the future.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-inr">
+            <div class="footer-top">
+            <div class="footer-logo"> 
+                <a href="#"><img src="assets/images/footer-logo.png" alt=""></a>
+            </div>
+            <div class="footer-social">
+                <ul class="reset-list">
+                    <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                    <li> <a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="#"><i class="fa-brands fa-github"></i></a></li>
+                    <li> <a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+                </ul> 
+            </div>
+            </div>
+            
+            <hr>
+
+            <div class="ftr-copyright-cntlr">
+                <div class="ftr-copyright-row">
+                    <div class="ftr-copyright-lft">
+                      <p>© 2026 DevConf. All rights reserved.</p>
+                    </div>
+                    <div class="ftr-copyright-rgt">
+                         <ul class="reset-list">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                         </ul>
+                    </div>
+                </div>
+         </div>
+        </div>
+        </div>
+    </footer>
+  </body>
 </html>
