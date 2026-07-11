@@ -24,8 +24,23 @@
     border-radius: 10px;
     border:1px solid #1D4ED8;
     text-decoration: none;
+    display: inline-block;
 
     
+}
+.secondary-btn{
+     max-width: 100%;
+     padding: 12px 20px;
+     text-align: center;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border:1px solid #0D1B2A;
+     border-radius: 12px;
+     color: #2563EB;
+     text-decoration: none;
+
+
 }
 /* header sec start */
 .header{
@@ -50,4 +65,196 @@
    text-decoration: none;
    color: #575757;
    font-size: 16px;
+}
+/* header sec end */
+
+
+
+/* banner sec start */
+
+.banner-sec{
+    position: relative;
+}
+
+.banner-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.inline-bg {
+    background-size: cover!important;
+    background-repeat: no-repeat!important;
+    background-position: center center!important;
+}
+.banner-sec-innr{
+   position:relative;
+   z-index: 11;
+   text-align: center;
+   color: #ffff;
+   padding-top: 136px;
+   padding-bottom: 80px;
+}
+.banner-sec-innr p{
+    max-width: 600px;
+
+    margin: 0 auto;
+}
+.bnner-sec-title{
+    padding-bottom: 16px;
+    font-size: 80px;
+}
+.bnr-sec-btn{
+    padding-top: 278px;
+}
+/* banner sec end*/
+
+
+
+/* spaker sec start */
+.speaker-card{
+    padding: 80px 0;
+}
+.spkr-card-intro-title{
+    text-align: center;
+    font-size: 56px;
+}
+
+.spkr-card-items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.spkr-card-items{
+    padding-top:56px;
+}
+.spkr-card-item-inr{
+  border: 1px solid #575757;
+  border-radius: 12px;
+}
+
+.spkr-card-item-des{
+    padding: 24px;
+}
+.spkr-card-item-img img{
+    border-radius:12px 12px 0 0;
+}
+.spkr-card-item-des h3{
+    font-size: 20px;
+    padding: 8px 0;
+}
+.spkr-card-item-des span{
+    font-size: 12px;
+    color: #2563EB;
+
+}
+.spkr-card-item-des p{
+    font-size: 14px;
+    color:#575757;
+
+}
+/* spaker sec end */
+
+/* ticket pricing sec start */
+
+.ticket-pricing-intro{
+    text-align: center;
+    
+}
+.ticket-pricing-intro .ticket-pricing-intro-title{
+    font-size: 48px;
+    text-transform: capitalize;
+    padding-bottom: 12px;
+}
+.ticket-pricing-intro-des p{
+    font-size: 16px;
+    color:#575757;
+
+}
+.pricing-card-items{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.pricing-card-item{
+    width: 30.333%;
+}
+.pricing-card-item.active {
+    background-color: #0D1B2A;
+}
+.pricing-card-item-inr{
+    padding:32px;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+}
+.pricing-card-item.active {border-radius: 12px;}
+
+.pricing-card-item.active .plan-name {
+    color: #93C5FD;
+    font-size: 13px;
+}
+
+.pricing-card-item.active .plan-price {
+    color: #FFFFFF;
+}
+.pricing-card-item-plan-features{
+    color: #333333;
+}
+.pricing-card-item.active .pricing-card-item-inr{
+    color: #ffff;
+}
+.pricing-card-item-inr .plan-price {
+    font-size: 44px;
+    padding: 8px 0;
+}
+.pricing-card-item-plan-features ul li{
+    padding: 12px 0;
+}
+.pricing-card-item-plan-features{
+    border-top: 1px solid #E5E7EB;
+}
+.pricing-card-item-inr .plan-duration{
+    padding-bottom: 20px;
+}
+.pricing-card-item-plan-features ul li {
+    position: relative;
+    padding-left: 18px;
+}
+
+.pricing-card-item-plan-features ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 19px;
+    width: 6px;
+    height: 6px;
+    background: #2563eb;
+    border-radius: 50%;
+}
+.plan-features-btn .primary-btn{
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #ffff;
+    color:#2563EB;
+    justify-content: center;
+}
+
+.active .plan-features-btn .primary-btn{
+    background-color:#2563EB;
+    color: #FFFFFF;
+
+}
+.plan-features-btn{
+    padding-top: 20px;
+}
+.active .pricing-card-item-plan-features{
+    color: #ffff;
+}
+.pricing-card-items{
+    padding-top: 48px;
 }
